@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#f6f7f4"/>
+      <stop offset="100%" stop-color="#dfe4dc"/>
+    </radialGradient>
+    <linearGradient id="oliveMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#586847"/>
+      <stop offset="55%" stop-color="#445236"/>
+      <stop offset="100%" stop-color="#2e3824"/>
+    </linearGradient>
+    <linearGradient id="oliveDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#35402a"/>
+      <stop offset="100%" stop-color="#232b1c"/>
+    </linearGradient>
+    <linearGradient id="panelCharcoal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c312e"/>
+      <stop offset="100%" stop-color="#1b1f1d"/>
+    </linearGradient>
+    <radialGradient id="shadow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101820" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="530" rx="195" ry="24" fill="url(#shadow2)"/>
+
+  <!-- Hood -->
+  <path d="M332 126 C322 76, 355 54, 400 54 C445 54, 478 76, 468 126 Z" fill="url(#oliveDark)" stroke="#232a1d" stroke-width="3.5"/>
+  <path d="M352 122 C352 84, 448 84, 448 122 Z" fill="#1e241b"/>
+
+  <!-- Left Sleeve -->
+  <path d="M294 148 L194 268 L172 448 L224 460 L264 316 L288 265 Z" fill="url(#oliveMain)" stroke="#242c1d" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Left Cuff -->
+  <path d="M172 440 L225 452 L221 474 L168 462 Z" fill="url(#panelCharcoal)"/>
+  <!-- Left Elbow Reinforcement -->
+  <path d="M204 295 L254 312 L245 362 L195 345 Z" fill="#2d3625" opacity="0.6"/>
+
+  <!-- Right Sleeve -->
+  <path d="M506 148 L606 268 L628 448 L576 460 L536 316 L512 265 Z" fill="url(#oliveMain)" stroke="#242c1d" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Right Cuff -->
+  <path d="M628 440 L575 452 L579 474 L632 462 Z" fill="url(#panelCharcoal)"/>
+  <!-- Right Shoulder Patch -->
+  <rect x="546" y="218" width="36" height="24" rx="4" transform="rotate(26 564 230)" fill="#202521" stroke="#c9a84c" stroke-width="1.5"/>
+
+  <!-- Torso Main -->
+  <path d="M294 148 L344 120 L456 120 L506 148 L522 492 C445 508, 355 508, 278 492 Z" fill="url(#oliveMain)" stroke="#242c1d" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Charcoal Tactical Shoulder Yoke -->
+  <path d="M294 148 L344 120 L456 120 L506 148 L496 208 C442 190, 358 190, 304 208 Z" fill="url(#panelCharcoal)" opacity="0.9"/>
+
+  <!-- Stand Collar -->
+  <path d="M342 114 L458 114 L452 152 L348 152 Z" fill="#232922" stroke="#171b16" stroke-width="3"/>
+
+  <!-- Center Waterproof Zipper & Storm Flap -->
+  <line x1="400" y1="120" x2="400" y2="500" stroke="#181c18" stroke-width="7"/>
+  <line x1="400" y1="126" x2="400" y2="496" stroke="#4c554d" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Zipper Pull -->
+  <rect x="394" y="138" width="12" height="22" rx="3" fill="#c9a84c"/>
+
+  <!-- Chest Zip Pocket (Right side of viewer) -->
+  <path d="M430 236 L490 236 L488 244 L430 244 Z" fill="#181d18"/>
+  <rect x="434" y="232" width="10" height="14" rx="2" fill="#c9a84c"/>
+
+  <!-- Small Brand Emblem (Left chest) -->
+  <circle cx="344" cy="240" r="11" fill="#232922" stroke="#c9a84c" stroke-width="1.8"/>
+  <path d="M339 243 L344 234 L349 243 Z" fill="#c9a84c"/>
+
+  <!-- Lower Slanted Hand Pockets -->
+  <line x1="306" y1="354" x2="342" y2="444" stroke="#1b211a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="494" y1="354" x2="458" y2="444" stroke="#1b211a" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Bottom Hem -->
+  <path d="M278 480 C355 496, 445 496, 522 480 L522 496 C445 512, 355 512, 278 496 Z" fill="#222820"/>
+</svg>

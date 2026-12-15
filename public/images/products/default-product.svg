@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#eef2ef"/>
+  <rect x="275" y="165" width="250" height="220" rx="24" fill="#ffffff" stroke="#cbd5ce" stroke-width="4"/>
+  <path d="M315 335 L375 268 L425 318 L460 282 L495 335 Z" fill="#00aa13" opacity="0.22"/>
+  <circle cx="355" cy="228" r="18" fill="#00aa13" opacity="0.35"/>
+  <text x="400" y="438" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#4a554e" text-anchor="middle">Foto Produk GoMarket</text>
+</svg>

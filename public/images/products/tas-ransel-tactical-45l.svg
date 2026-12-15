@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg1" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#f5f7f5"/>
+      <stop offset="100%" stop-color="#dde3de"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e5b44"/>
+      <stop offset="55%" stop-color="#3b4633"/>
+      <stop offset="100%" stop-color="#283022"/>
+    </linearGradient>
+    <linearGradient id="packPocket" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#45523c"/>
+      <stop offset="100%" stop-color="#2b3425"/>
+    </linearGradient>
+    <linearGradient id="strapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b2f2c"/>
+      <stop offset="100%" stop-color="#171a18"/>
+    </linearGradient>
+    <radialGradient id="shadow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101820" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <ellipse cx="400" cy="522" rx="185" ry="26" fill="url(#shadow1)"/>
+
+  <!-- Top carry handle -->
+  <path d="M352 108 C352 72, 448 72, 448 108" fill="none" stroke="#1e221e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M362 108 C362 84, 438 84, 438 108" fill="none" stroke="#3c433d" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Shoulder strap hints -->
+  <path d="M275 160 C235 215, 222 330, 240 440 L264 440 C252 335, 260 230, 290 175 Z" fill="url(#strapGrad)"/>
+  <path d="M525 160 C565 215, 578 330, 560 440 L536 440 C548 335, 540 230, 510 175 Z" fill="url(#strapGrad)"/>
+
+  <!-- Side bottle / tactical pouches -->
+  <rect x="234" y="310" width="38" height="145" rx="14" fill="#2d3627" stroke="#1f251b" stroke-width="3"/>
+  <rect x="528" y="310" width="38" height="145" rx="14" fill="#2d3627" stroke="#1f251b" stroke-width="3"/>
+
+  <!-- Main Backpack Silhouette -->
+  <rect x="262" y="102" width="276" height="404" rx="54" fill="url(#packBody)" stroke="#222a1e" stroke-width="4"/>
+  <!-- Highlight sheen -->
+  <path d="M312 114 L488 114 C512 114, 526 130, 526 154 L526 210 C455 186, 345 186, 274 210 L274 154 C274 130, 288 114, 312 114 Z" fill="#ffffff" opacity="0.06"/>
+
+  <!-- Top Utility Compartment -->
+  <rect x="292" y="148" width="216" height="118" rx="22" fill="url(#packPocket)" stroke="#21281d" stroke-width="3"/>
+  <!-- Velcro Patch Panel -->
+  <rect x="336" y="168" width="128" height="36" rx="6" fill="#242922" stroke="#5a6850" stroke-width="2"/>
+  <text x="400" y="191" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#c9a84c" text-anchor="middle" letter-spacing="2.5">TACTICAL 45L</text>
+
+  <!-- Upper MOLLE Webbing -->
+  <g fill="#262d22" stroke="#1b2018" stroke-width="1.5">
+    <rect x="312" y="218" width="176" height="14" rx="3"/>
+    <rect x="312" y="240" width="176" height="14" rx="3"/>
+  </g>
+  <g stroke="#56634d" stroke-width="2">
+    <line x1="350" y1="218" x2="350" y2="254"/>
+    <line x1="400" y1="218" x2="400" y2="254"/>
+    <line x1="450" y1="218" x2="450" y2="254"/>
+  </g>
+
+  <!-- Lower Main Front Pocket -->
+  <rect x="286" y="284" width="228" height="196" rx="24" fill="url(#packPocket)" stroke="#1e251a" stroke-width="3"/>
+  <!-- Zipper line & gold pull -->
+  <path d="M306 294 L494 294" stroke="#181c16" stroke-width="5" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <rect x="442" y="288" width="14" height="22" rx="4" fill="#c9a84c"/>
+
+  <!-- Lower MOLLE Webbing (4 rows) -->
+  <g fill="#232a1f" stroke="#181d16" stroke-width="1.5">
+    <rect x="308" y="324" width="184" height="16" rx="3"/>
+    <rect x="308" y="352" width="184" height="16" rx="3"/>
+    <rect x="308" y="380" width="184" height="16" rx="3"/>
+    <rect x="308" y="408" width="184" height="16" rx="3"/>
+  </g>
+  <g stroke="#55624b" stroke-width="2">
+    <line x1="344" y1="324" x2="344" y2="424"/>
+    <line x1="382" y1="324" x2="382" y2="424"/>
+    <line x1="418" y1="324" x2="418" y2="424"/>
+    <line x1="456" y1="324" x2="456" y2="424"/>
+  </g>
+
+  <!-- Compression Straps & Buckles -->
+  <g fill="#1c201c">
+    <rect x="242" y="218" width="44" height="16" rx="4"/>
+    <rect x="514" y="218" width="44" height="16" rx="4"/>
+    <rect x="242" y="370" width="44" height="16" rx="4"/>
+    <rect x="514" y="370" width="44" height="16" rx="4"/>
+    <!-- Vertical front strap & Y-buckle -->
+    <rect x="392" y="102" width="16" height="44" rx="2"/>
+    <rect x="386" y="128" width="28" height="20" rx="4" fill="#151815" stroke="#454d45" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle spec pill -->
+  <rect x="308" y="446" width="184" height="22" rx="11" fill="#1e241b" opacity="0.8"/>
+  <text x="400" y="461" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#d7e2d5" text-anchor="middle" letter-spacing="1.2">CORDURA 1000D • WATERPROOF</text>
+</svg>

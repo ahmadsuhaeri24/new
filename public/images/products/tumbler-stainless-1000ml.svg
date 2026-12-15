@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#f7f8f7"/>
+      <stop offset="100%" stop-color="#dde2df"/>
+    </radialGradient>
+    <linearGradient id="matteBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191c1f"/>
+      <stop offset="28%" stop-color="#343a40"/>
+      <stop offset="55%" stop-color="#22262a"/>
+      <stop offset="85%" stop-color="#15181b"/>
+      <stop offset="100%" stop-color="#272c31"/>
+    </linearGradient>
+    <linearGradient id="steelRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e"/>
+      <stop offset="30%" stop-color="#eef2f6"/>
+      <stop offset="65%" stop-color="#aeb7c0"/>
+      <stop offset="100%" stop-color="#6e7681"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14171a"/>
+      <stop offset="40%" stop-color="#2c3137"/>
+      <stop offset="100%" stop-color="#121518"/>
+    </linearGradient>
+    <radialGradient id="shadow4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101820" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <ellipse cx="400" cy="528" rx="135" ry="22" fill="url(#shadow4)"/>
+
+  <!-- Carry Loop Handle -->
+  <path d="M352 104 C352 54, 448 54, 448 104" fill="none" stroke="#1e2226" stroke-width="18" stroke-linecap="round"/>
+  <path d="M362 102 C362 68, 438 68, 438 102" fill="none" stroke="#3c434a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Screw Cap -->
+  <rect x="336" y="96" width="128" height="44" rx="10" fill="url(#capGrad)" stroke="#111417" stroke-width="2.5"/>
+  <!-- Grip Ridges on Cap -->
+  <g stroke="#3d444c" stroke-width="2">
+    <line x1="354" y1="104" x2="354" y2="132"/>
+    <line x1="368" y1="104" x2="368" y2="132"/>
+    <line x1="382" y1="104" x2="382" y2="132"/>
+    <line x1="418" y1="104" x2="418" y2="132"/>
+    <line x1="432" y1="104" x2="432" y2="132"/>
+    <line x1="446" y1="104" x2="446" y2="132"/>
+  </g>
+
+  <!-- Brushed Stainless Steel Neck Collar -->
+  <rect x="334" y="138" width="132" height="22" rx="4" fill="url(#steelRim)"/>
+
+  <!-- Bottle Shoulder Taper -->
+  <path d="M334 158 L466 158 C482 178, 492 198, 492 222 L492 496 C492 512, 478 522, 460 522 L340 522 C322 522, 308 512, 308 496 L308 222 C308 198, 318 178, 334 158 Z" fill="url(#matteBody)" stroke="#101316" stroke-width="3"/>
+
+  <!-- Soft Vertical Specular Reflection -->
+  <rect x="342" y="218" width="22" height="278" rx="11" fill="#ffffff" opacity="0.08"/>
+
+  <!-- Subtle Gold Accent Ring & Minimalist Mountain Emblem -->
+  <rect x="309" y="220" width="182" height="3.5" fill="#c9a84c" opacity="0.85"/>
+  <circle cx="400" cy="316" r="32" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.8"/>
+  <path d="M380 328 L394 302 L404 318 L410 310 L422 328 Z" fill="#c9a84c" opacity="0.85"/>
+  <text x="400" y="378" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#e5e7eb" text-anchor="middle" letter-spacing="3">THERMO 304</text>
+  <text x="400" y="398" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#9ca3af" text-anchor="middle" letter-spacing="2">1000 ML • VACUUM</text>
+
+  <!-- Stainless Base Ring -->
+  <path d="M308 492 L492 492 L492 500 C492 513, 478 522, 460 522 L340 522 C322 522, 308 513, 308 500 Z" fill="url(#steelRim)"/>
+</svg>

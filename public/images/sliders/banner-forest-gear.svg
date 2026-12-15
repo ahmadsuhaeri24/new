@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520">
+  <defs>
+    <linearGradient id="bgFor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b14"/>
+      <stop offset="50%" stop-color="#143322"/>
+      <stop offset="100%" stop-color="#1e462d"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="78%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0d1b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="520" fill="url(#bgFor)"/>
+  <rect width="1440" height="520" fill="url(#emeraldGlow)"/>
+
+  <!-- Layered Mountain Contour Silhouette -->
+  <path d="M0 440 L210 340 L390 400 L640 270 L870 365 L1120 190 L1320 300 L1440 245 L1440 520 L0 520 Z" fill="#0b1510" opacity="0.55"/>
+  <path d="M0 470 L280 390 L520 435 L780 315 L1030 400 L1240 265 L1440 355 L1440 520 L0 520 Z" fill="#08100c" opacity="0.65"/>
+
+  <!-- Precision Compass Graphic -->
+  <g transform="translate(1110, 235)" opacity="0.88">
+    <circle r="155" fill="none" stroke="#e5c76b" stroke-opacity="0.28" stroke-width="2"/>
+    <circle r="122" fill="#0d1b14" fill-opacity="0.5" stroke="#22c55e" stroke-opacity="0.38" stroke-width="2" stroke-dasharray="6 6"/>
+    <polygon points="0,-105 22,-22 105,0 22,22 0,105 -22,22 -105,0 -22,-22" fill="#d4af37" fill-opacity="0.24" stroke="#e5c76b" stroke-width="2"/>
+    <polygon points="0,-78 11,-11 0,0 -11,-11" fill="#e5c76b"/>
+    <polygon points="0,78 11,11 0,0 -11,11" fill="#4ade80" fill-opacity="0.6"/>
+    <circle r="9" fill="#0d1b14" stroke="#e5c76b" stroke-width="3"/>
+  </g>
+  <rect x="0" y="512" width="1440" height="8" fill="#00aa13" opacity="0.85"/>
+</svg>

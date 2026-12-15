@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg6" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f6f7f5"/>
+      <stop offset="100%" stop-color="#dde1dc"/>
+    </radialGradient>
+    <linearGradient id="bootUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#586349"/>
+      <stop offset="55%" stop-color="#3e4733"/>
+      <stop offset="100%" stop-color="#293022"/>
+    </linearGradient>
+    <linearGradient id="bootLeather" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#363a37"/>
+      <stop offset="100%" stop-color="#1d201e"/>
+    </linearGradient>
+    <linearGradient id="soleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#262a2d"/>
+      <stop offset="100%" stop-color="#111315"/>
+    </linearGradient>
+    <radialGradient id="shadow6" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101820" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg6)"/>
+  <ellipse cx="408" cy="494" rx="235" ry="26" fill="url(#shadow6)"/>
+
+  <!-- Back Pull Tab -->
+  <path d="M204 176 C182 162, 182 134, 212 142 L226 164 Z" fill="#1e221e"/>
+
+  <!-- High-Cut Padded Ankle Collar -->
+  <path d="M210 156 C248 144, 318 140, 368 158 L382 220 L206 232 Z" fill="#232824" stroke="#141815" stroke-width="3.5"/>
+
+  <!-- Main Boot Body -->
+  <path d="M208 216 L378 198 C406 254, 444 296, 514 316 C568 330, 610 356, 616 404 L610 434 L196 434 L190 368 C192 308, 198 258, 208 216 Z" fill="url(#bootUpper)" stroke="#1d2319" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Side Cordura Mesh Panel -->
+  <path d="M276 266 L392 252 L456 322 L434 388 L294 388 Z" fill="#2f3728" stroke="#1f251b" stroke-width="2.5"/>
+
+  <!-- Heel Counter & Reinforced Rubber Toe Cap -->
+  <path d="M196 430 L192 346 C224 334, 256 348, 272 384 L276 430 Z" fill="url(#bootLeather)"/>
+  <path d="M518 320 C570 332, 610 358, 616 404 L610 432 L506 432 C502 386, 506 348, 518 320 Z" fill="url(#bootLeather)"/>
+
+  <!-- Speed Lacing Hooks & Laces -->
+  <g stroke="#c9a84c" stroke-width="5" stroke-linecap="round">
+    <line x1="364" y1="200" x2="404" y2="218"/>
+    <line x1="378" y1="234" x2="424" y2="254"/>
+    <line x1="398" y1="268" x2="452" y2="288"/>
+    <line x1="428" y1="300" x2="486" y2="316"/>
+  </g>
+  <g fill="#d4b457" stroke="#1b1f1c" stroke-width="2">
+    <circle cx="364" cy="200" r="6"/>
+    <circle cx="378" cy="234" r="6"/>
+    <circle cx="398" cy="268" r="6"/>
+    <circle cx="428" cy="300" r="6"/>
+  </g>
+
+  <!-- Midsole Shock Absorber Band -->
+  <path d="M188 424 L618 424 L622 452 C535 462, 315 462, 184 450 Z" fill="#4f5851" stroke="#181c1a" stroke-width="3"/>
+
+  <!-- Aggressive Anti-Slip Lug Outsole -->
+  <path d="M184 448 L622 448 L620 468 L596 480 L578 480 L570 468 L546 468 L538 482 L512 482 L504 468 L478 468 L470 482 L444 482 L436 468 L408 468 L400 482 L374 482 L366 468 L338 468 L330 482 L302 482 L294 468 L266 468 L258 482 L226 482 L218 468 L194 468 L184 458 Z" fill="url(#soleGrad)"/>
+</svg>

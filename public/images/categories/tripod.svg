@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g stroke="#112540" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top Mount Plate & Head -->
+    <rect x="44" y="13" width="40" height="11" rx="4" fill="#8b9299"/>
+    <rect x="52" y="24" width="24" height="15" rx="4" fill="#223b56"/>
+    <!-- Pan Handle -->
+    <line x1="76" y1="30" x2="96" y2="25" stroke="#112540" stroke-width="5.5"/>
+    <circle cx="98" cy="24.5" r="4" fill="#8b9299"/>
+    <!-- Center Collar Hub -->
+    <rect x="42" y="39" width="44" height="14" rx="5" fill="#223b56"/>
+    <circle cx="64" cy="46" r="4.5" fill="#8b9299" stroke-width="3"/>
+    <!-- Center Column & Leg -->
+    <rect x="59" y="53" width="10" height="58" rx="3" fill="#8b9299"/>
+    <rect x="56" y="78" width="16" height="9" rx="3" fill="#223b56"/>
+    <rect x="57" y="108" width="14" height="7" rx="3" fill="#223b56"/>
+    <!-- Left Telescopic Leg -->
+    <polygon points="46,53 56,53 33,110 23,110" fill="#223b56"/>
+    <line x1="48" y1="58" x2="31" y2="103" stroke="#ffffff" stroke-width="2.5" opacity="0.35"/>
+    <rect x="29" y="78" width="17" height="9" rx="3" transform="rotate(22 37.5 82.5)" fill="#8b9299"/>
+    <rect x="19" y="108" width="17" height="7" rx="3" fill="#8b9299"/>
+    <!-- Right Telescopic Leg -->
+    <polygon points="72,53 82,53 105,110 95,110" fill="#223b56"/>
+    <line x1="80" y1="58" x2="97" y2="103" stroke="#ffffff" stroke-width="2.5" opacity="0.35"/>
+    <rect x="82" y="78" width="17" height="9" rx="3" transform="rotate(-22 90.5 82.5)" fill="#8b9299"/>
+    <rect x="92" y="108" width="17" height="7" rx="3" fill="#8b9299"/>
+  </g>
+</svg>

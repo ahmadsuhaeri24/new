@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520">
+  <defs>
+    <linearGradient id="bgOlv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141c16"/>
+      <stop offset="52%" stop-color="#223124"/>
+      <stop offset="100%" stop-color="#2f3f2c"/>
+    </linearGradient>
+    <radialGradient id="goldHalo1" cx="76%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#00aa13" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#141c16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPat1" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="520" fill="url(#bgOlv)"/>
+  <rect width="1440" height="520" fill="url(#gridPat1)"/>
+  <rect width="1440" height="520" fill="url(#goldHalo1)"/>
+
+  <!-- Decorative Tactical Reticle Graphic on Right -->
+  <g transform="translate(1070, 260)" opacity="0.9">
+    <circle r="190" fill="none" stroke="#d4af37" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="10 8"/>
+    <circle r="138" fill="none" stroke="#d4af37" stroke-opacity="0.4" stroke-width="2"/>
+    <circle r="84" fill="#101812" fill-opacity="0.55" stroke="#d4af37" stroke-opacity="0.72" stroke-width="2.5"/>
+    <circle r="10" fill="#d4af37"/>
+    <line x1="-220" y1="0" x2="-30" y2="0" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="30" y1="0" x2="220" y2="0" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="0" y1="-220" x2="0" y2="-30" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="0" y1="30" x2="0" y2="220" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Mil-dot ticks -->
+    <g fill="#e5c76b">
+      <circle cx="-60" cy="0" r="3"/><circle cx="-90" cy="0" r="3"/><circle cx="-120" cy="0" r="3"/>
+      <circle cx="60" cy="0" r="3"/><circle cx="90" cy="0" r="3"/><circle cx="120" cy="0" r="3"/>
+      <circle cx="0" cy="-60" r="3"/><circle cx="0" cy="-90" r="3"/><circle cx="0" cy="60" r="3"/><circle cx="0" cy="90" r="3"/>
+    </g>
+  </g>
+
+  <!-- Subtle diagonal tactical stripe -->
+  <path d="M880 0 L940 0 L760 520 L700 520 Z" fill="#d4af37" opacity="0.06"/>
+  <path d="M955 0 L970 0 L790 520 L775 520 Z" fill="#d4af37" opacity="0.12"/>
+  <rect x="0" y="512" width="1440" height="8" fill="#d4af37" opacity="0.7"/>
+</svg>

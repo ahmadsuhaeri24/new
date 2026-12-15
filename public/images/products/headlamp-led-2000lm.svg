@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#28313a"/>
+      <stop offset="100%" stop-color="#14191e"/>
+    </radialGradient>
+    <radialGradient id="beamGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffde8" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ffe77a" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5b646e"/>
+      <stop offset="45%" stop-color="#2c333b"/>
+      <stop offset="100%" stop-color="#15191d"/>
+    </linearGradient>
+    <linearGradient id="bezelGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c76b"/>
+      <stop offset="50%" stop-color="#b58d2e"/>
+      <stop offset="100%" stop-color="#7c5e17"/>
+    </linearGradient>
+    <linearGradient id="strapOlive" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c3428"/>
+      <stop offset="50%" stop-color="#45523d"/>
+      <stop offset="100%" stop-color="#242b21"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg3)"/>
+
+  <!-- Ambient LED light halo -->
+  <circle cx="400" cy="300" r="240" fill="url(#beamGlow)"/>
+
+  <!-- Elastic Headstrap Band (3D loop behind headlamp) -->
+  <path d="M180 286 C155 210, 250 155, 400 155 C550 155, 645 210, 620 286 C605 330, 560 356, 510 364" fill="none" stroke="url(#strapOlive)" stroke-width="46" stroke-linecap="round"/>
+  <path d="M180 286 C195 330, 240 356, 290 364" fill="none" stroke="url(#strapOlive)" stroke-width="46" stroke-linecap="round"/>
+  <!-- Strap center reflective stripe -->
+  <path d="M182 282 C164 218, 256 164, 400 164 C544 164, 636 218, 618 282" fill="none" stroke="#c9a84c" stroke-width="3" stroke-dasharray="14 10" opacity="0.6"/>
+
+  <!-- Top Over-Head Strap -->
+  <path d="M366 156 C380 120, 420 120, 434 156" fill="none" stroke="#364030" stroke-width="22"/>
+
+  <!-- Mounting Bracket Plate -->
+  <rect x="278" y="256" width="244" height="104" rx="22" fill="#1e242a" stroke="#3c4650" stroke-width="3"/>
+
+  <!-- Left & Right Aluminum Heat-Sink Housing -->
+  <rect x="294" y="246" width="212" height="124" rx="28" fill="url(#metalGrad)" stroke="#111519" stroke-width="3.5"/>
+  <!-- Cooling Fins -->
+  <g stroke="#111519" stroke-width="3.5">
+    <line x1="318" y1="254" x2="318" y2="362"/>
+    <line x1="332" y1="254" x2="332" y2="362"/>
+    <line x1="468" y1="254" x2="468" y2="362"/>
+    <line x1="482" y1="254" x2="482" y2="362"/>
+  </g>
+
+  <!-- USB-C Charge Port & Power Indicator -->
+  <rect x="488" y="288" width="12" height="28" rx="4" fill="#0d1115" stroke="#5b646e" stroke-width="1.5"/>
+  <circle cx="312" cy="276" r="5" fill="#22c55e"/>
+  <circle cx="312" cy="292" r="5" fill="#22c55e"/>
+  <circle cx="312" cy="308" r="5" fill="#22c55e"/>
+
+  <!-- Main Center Lamp Barrel & Gold Bezel -->
+  <circle cx="400" cy="308" r="82" fill="#181d22" stroke="#48525c" stroke-width="4"/>
+  <circle cx="400" cy="308" r="71" fill="url(#bezelGold)"/>
+  <circle cx="400" cy="308" r="61" fill="#1b222a"/>
+  <!-- Reflector Cone -->
+  <circle cx="400" cy="308" r="54" fill="url(#beamGlow)"/>
+  <circle cx="400" cy="308" r="46" fill="#fffdf0" opacity="0.92"/>
+  <!-- High-Power LED Emitter Die -->
+  <rect x="383" y="291" width="34" height="34" rx="6" fill="#ffd94a" stroke="#d97706" stroke-width="2"/>
+  <line x1="400" y1="291" x2="400" y2="325" stroke="#fff9d6" stroke-width="2"/>
+  <line x1="383" y1="308" x2="417" y2="308" stroke="#fff9d6" stroke-width="2"/>
+
+  <!-- Spec Badge -->
+  <rect x="275" y="458" width="250" height="32" rx="16" fill="#0f1419" stroke="#3c4650" stroke-width="1.5"/>
+  <text x="400" y="479" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#e5c76b" text-anchor="middle" letter-spacing="1.6">2000 LUMENS • USB-C • IPX5</text>
+</svg>

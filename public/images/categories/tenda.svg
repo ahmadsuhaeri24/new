@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g stroke="#112540" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top Crossed Pole Tips -->
+    <line x1="57" y1="22" x2="64" y2="33"/>
+    <line x1="71" y1="22" x2="64" y2="33"/>
+    <!-- Main Tent Canopy -->
+    <path d="M64 31 L112 98 L16 98 Z" fill="#8b9299"/>
+    <!-- Left Light Side Panel -->
+    <path d="M64 31 L42 98 L16 98 Z" fill="#ffffff"/>
+    <!-- Right Shaded Side Panel -->
+    <path d="M64 31 L112 98 L86 98 Z" fill="#6d7883"/>
+    <!-- Center Tent Door Opening -->
+    <path d="M64 53 L83 98 L45 98 Z" fill="#223b56"/>
+    <!-- Inner Tent Pole / Center Zip -->
+    <line x1="64" y1="53" x2="64" y2="98" stroke="#8b9299" stroke-width="3.5"/>
+    <!-- Ground Base Line & Stakes -->
+    <line x1="10" y1="98" x2="118" y2="98" stroke="#112540" stroke-width="5.5"/>
+    <line x1="16" y1="98" x2="12" y2="107" stroke="#112540" stroke-width="4.5"/>
+    <line x1="112" y1="98" x2="116" y2="107" stroke="#112540" stroke-width="4.5"/>
+  </g>
+</svg>

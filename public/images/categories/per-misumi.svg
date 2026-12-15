@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g stroke="#112540" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back coil loops -->
+    <path d="M32 32 L96 42" stroke="#223b56" stroke-width="11"/>
+    <path d="M32 52 L96 62" stroke="#223b56" stroke-width="11"/>
+    <path d="M32 72 L96 82" stroke="#223b56" stroke-width="11"/>
+    <path d="M32 92 L96 102" stroke="#223b56" stroke-width="11"/>
+    <!-- Top flat ground coil end -->
+    <rect x="28" y="18" width="72" height="13" rx="6.5" fill="#8b9299"/>
+    <!-- Front diagonal helical coils (high contrast steel + white sheen) -->
+    <path d="M96 29 L32 45" stroke="#112540" stroke-width="16"/>
+    <path d="M96 29 L32 45" stroke="#8b9299" stroke-width="8"/>
+    <path d="M92 28 L38 41" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+
+    <path d="M96 49 L32 65" stroke="#112540" stroke-width="16"/>
+    <path d="M96 49 L32 65" stroke="#8b9299" stroke-width="8"/>
+    <path d="M92 48 L38 61" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+
+    <path d="M96 69 L32 85" stroke="#112540" stroke-width="16"/>
+    <path d="M96 69 L32 85" stroke="#8b9299" stroke-width="8"/>
+    <path d="M92 68 L38 81" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+
+    <path d="M96 89 L32 105" stroke="#112540" stroke-width="16"/>
+    <path d="M96 89 L32 105" stroke="#8b9299" stroke-width="8"/>
+    <path d="M92 88 L38 101" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+
+    <!-- Bottom flat ground coil end -->
+    <rect x="28" y="99" width="72" height="13" rx="6.5" fill="#8b9299"/>
+  </g>
+</svg>

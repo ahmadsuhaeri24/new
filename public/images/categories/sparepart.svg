@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g stroke="#112540" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Precision Gear (top-left) -->
+    <path d="M46 18 L54 18 L56 26 C59 27 62 28 65 30 L72 26 L78 32 L74 39 C76 42 77 45 78 48 L86 50 L86 58 L78 60 C77 63 76 66 74 69 L78 76 L72 82 L65 78 C62 80 59 81 56 82 L54 90 L46 90 L44 82 C41 81 38 80 35 78 L28 82 L22 76 L26 69 C24 66 23 63 22 60 L14 58 L14 50 L22 48 C23 45 24 42 26 39 L22 32 L28 26 L35 30 C38 28 41 27 44 26 Z" fill="#8b9299"/>
+    <circle cx="50" cy="54" r="16" fill="#ffffff"/>
+    <circle cx="50" cy="54" r="7" fill="#223b56"/>
+    <!-- Diagonal Wrench (bottom-right foreground) -->
+    <path d="M98 46 C90 46 84 52 84 60 C84 62 84.5 64 85.4 66 L54 97.4 C51 100.4 51 105.4 54 108.4 C57 111.4 62 111.4 65 108.4 L96.4 77 C98.4 77.9 100.4 78.4 102.6 78.4 C110.6 78.4 116.6 72.4 116.6 64.4 C116.6 62.6 116.2 60.8 115.6 59.2 L106.5 68.2 L96.2 65.5 L93.5 55.2 L102.5 46.4 C101 46.1 99.5 46 98 46 Z" fill="#223b56"/>
+    <path d="M60 102 L86 76" stroke="#ffffff" stroke-width="3" opacity="0.55"/>
+  </g>
+</svg>
