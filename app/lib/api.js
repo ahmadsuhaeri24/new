@@ -1,5 +1,8 @@
-export const API_URL =
-  process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8080";
+
+export const API_URL = (
+  process.env.NEXT_PUBLIC_API_URL ||
+  "https://bediler-backend1.vercel.app"
+).replace(/\/+$/, "");
 
 export const DEFAULT_PRODUCT_IMAGE = "/images/products/default-product.svg";
 
@@ -7,6 +10,7 @@ export function resolveMediaUrl(url, fallback = "") {
   if (!url) return fallback;
   const trimmed = String(url).trim();
   if (!trimmed) return fallback;
+
   if (
     trimmed.startsWith("http://") ||
     trimmed.startsWith("https://") ||
@@ -16,6 +20,7 @@ export function resolveMediaUrl(url, fallback = "") {
   ) {
     return trimmed;
   }
+
   return `${API_URL}${trimmed.startsWith("/") ? "" : "/"}${trimmed}`;
 }
 
@@ -31,7 +36,6 @@ export function formatRupiah(num) {
   }).format(Number(num || 0));
 }
 
-// ===== CART =====
 const CART_KEY = "gomarket_cart_v2";
 
 export function getCart() {
@@ -53,9 +57,16 @@ export function addToCart(product, qty = 1, variantId = "") {
   const cart = getCart();
   const variant = (product.variants || []).find((v) => v.id === variantId);
   const price = variant ? variant.price : product.harga;
-  const originalPrice = variant ? (variant.original_price || variant.price) : (product.original_price || product.harga);
-  const availableStock = variant?.stock > 0 ? variant.stock : (product.stok || 99);
-  const idx = cart.findIndex((i) => i.id === product.id && (i.variant_id || "") === (variantId || ""));
+  const originalPrice = variant
+    ? variant.original_price || variant.price
+    : product.original_price || product.harga;
+  const availableStock =
+    variant?.stock > 0 ? variant.stock : product.stok || 99;
+
+  const idx = cart.findIndex(
+    (i) => i.id === product.id && (i.variant_id || "") === (variantId || "")
+  );
+
   if (idx >= 0) {
     cart[idx].qty = Math.min(availableStock, cart[idx].qty + qty);
   } else {
@@ -74,18 +85,22 @@ export function addToCart(product, qty = 1, variantId = "") {
       qty,
     });
   }
+
   saveCart(cart);
   return cart;
 }
 
 export function updateCartQty(productId, qty, variantId = "") {
   let cart = getCart();
-  const matches = (i) => i.id === productId && (i.variant_id || "") === (variantId || "");
+  const matches = (i) =>
+    i.id === productId && (i.variant_id || "") === (variantId || "");
+
   if (qty <= 0) {
     cart = cart.filter((i) => !matches(i));
   } else {
     cart = cart.map((i) => (matches(i) ? { ...i, qty } : i));
   }
+
   saveCart(cart);
   return cart;
 }
@@ -94,7 +109,6 @@ export function clearCart() {
   saveCart([]);
 }
 
-// ===== USER AUTH (PEMBELI) — TERPISAH DARI ADMIN =====
 const USER_TOKEN_KEY = "gomarket_user_token";
 const USER_INFO_KEY = "gomarket_user_info";
 
@@ -123,7 +137,6 @@ export function clearUserSession() {
   window.dispatchEvent(new Event("auth-updated"));
 }
 
-// ===== ADMIN AUTH — TERPISAH DARI USER BIASA =====
 const ADMIN_TOKEN_KEY = "gomarket_admin_token";
 const ADMIN_INFO_KEY = "gomarket_admin_info";
 
@@ -154,6 +167,7 @@ export function formatDateTime(iso) {
   if (!iso) return "-";
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return "-";
+
   return new Intl.DateTimeFormat("id-ID", {
     day: "2-digit",
     month: "short",
@@ -214,6 +228,7 @@ export function statusLabel(status) {
       desc: "Pesanan dibatalkan.",
     },
   };
+
   return (
     map[status] || {
       text: status,
