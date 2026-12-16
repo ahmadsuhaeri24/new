@@ -11,17 +11,18 @@ export function resolveMediaUrl(url, fallback = "") {
   const trimmed = String(url).trim();
   if (!trimmed) return fallback;
 
+  // Keep absolute and browser-generated URLs unchanged.
   if (
-    trimmed.startsWith("http://") ||
-    trimmed.startsWith("https://") ||
+    /^(https?:)?\/\//i.test(trimmed) ||
     trimmed.startsWith("data:") ||
-    trimmed.startsWith("blob:") ||
-    trimmed.startsWith("/images/")
+    trimmed.startsWith("blob:")
   ) {
     return trimmed;
   }
 
-  return `${API_URL}${trimmed.startsWith("/") ? "" : "/"}${trimmed}`;
+  // Media paths stored by the API (for example /cdn/uploads/file.jpg)
+  // are served from the Next.js public directory after assets are migrated.
+  return trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
 }
 
 export function resolveAvatarUrl(avatar) {
