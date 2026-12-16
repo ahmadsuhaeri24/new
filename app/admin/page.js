@@ -174,14 +174,48 @@ export default function AdminDashboardPage() {
         router.replace("/admin/login");
         return;
       }
-      setSettings(await sRes.json());
-      setOrders(await oRes.json());
-      setProducts(await pRes.json());
-      setUsers(await uRes.json());
-      if (cRes.ok) setCategories(await cRes.json());
-      if (dbRes.ok) setDbStats(await dbRes.json());
-      if (slRes.ok) setSliders(await slRes.json());
-      if (cmRes.ok) setCampaigns(await cmRes.json());
+      const [sData, oData, pData, uData, cData, dbData, slData, cmData] =
+        await Promise.all([
+          sRes.json().catch(() => null),
+          oRes.json().catch(() => null),
+          pRes.json().catch(() => null),
+          uRes.json().catch(() => null),
+          cRes.json().catch(() => null),
+          dbRes.json().catch(() => null),
+          slRes.json().catch(() => null),
+          cmRes.json().catch(() => null),
+        ]);
+
+      if (!sRes.ok) {
+        setErr(
+          sData?.error ||
+            sData?.message ||
+            `Gagal memuat dashboard admin (HTTP ${sRes.status}).`
+        );
+        setSettings(null);
+        setOrders([]);
+        setProducts([]);
+        setUsers([]);
+        setSliders([]);
+        setCampaigns([]);
+        return;
+      }
+
+      setSettings(sData && typeof sData === "object" && !Array.isArray(sData) ? sData : null);
+      setOrders(Array.isArray(oData) ? oData : []);
+      setProducts(Array.isArray(pData) ? pData : []);
+      setUsers(Array.isArray(uData) ? uData : []);
+      if (cRes.ok && Array.isArray(cData)) setCategories(cData);
+      if (dbRes.ok && dbData && typeof dbData === "object") setDbStats(dbData);
+      if (slRes.ok && Array.isArray(slData)) setSliders(slData);
+      if (cmRes.ok && Array.isArray(cmData)) setCampaigns(cmData);
+
+      const failed = [oRes, pRes, uRes, cRes, dbRes, slRes, cmRes].find(
+        (response) => !response.ok && response.status >= 500
+      );
+      if (failed) {
+        setErr(`Sebagian data admin belum dapat dimuat (HTTP ${failed.status}). Backend sedang bermasalah.`);
+      }
     } catch {
       setErr("Gagal memuat data admin. Pastikan backend Go aktif.");
     } finally {
