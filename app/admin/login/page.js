@@ -7,8 +7,8 @@ import { API_URL, setAdminSession } from "../../lib/api";
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("admin@gomarket.id");
-  const [password, setPassword] = useState("admin123");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -22,12 +22,27 @@ export default function AdminLoginPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
       });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Login admin gagal");
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(
+          data.error ||
+            data.message ||
+            (res.status === 503
+              ? "Backend belum siap. Periksa koneksi database dan konfigurasi Vercel."
+              : `Login admin gagal (HTTP ${res.status}).`)
+        );
+      }
+      if (!data.token || !data.admin) {
+        throw new Error("Server tidak mengirim sesi admin yang valid.");
+      }
       setAdminSession(data.token, data.admin);
-      router.push("/admin");
+      router.replace("/admin");
     } catch (err) {
-      setError(err.message);
+      setError(
+        err instanceof TypeError
+          ? "Tidak dapat terhubung ke server admin. Periksa koneksi backend."
+          : err.message || "Login admin gagal."
+      );
     } finally {
       setLoading(false);
     }
@@ -64,6 +79,8 @@ export default function AdminLoginPage() {
               type="email"
               className="input"
               required
+              autoComplete="username"
+              placeholder="Masukkan email admin"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />
@@ -74,6 +91,8 @@ export default function AdminLoginPage() {
               type="password"
               className="input"
               required
+              autoComplete="current-password"
+              placeholder="Masukkan password admin"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
             />
@@ -98,7 +117,7 @@ export default function AdminLoginPage() {
             textAlign: "center",
           }}
         >
-          Default lokal: <code>admin@gomarket.id</code> / <code>admin123</code>
+          Gunakan email dan password akun Admin yang terdaftar di database toko.
           <div style={{ marginTop: 10 }}>
             <Link href="/login" style={{ color: "var(--go-green-dark)", fontWeight: 700 }}>
               &larr; Kembali ke Login Pembeli
